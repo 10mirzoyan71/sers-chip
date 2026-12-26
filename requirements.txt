@@ -1,0 +1,7 @@
+numpy>=2.0
+scipy>=1.14
+matplotlib>=3.9
+pytest>=8
+# only for surrogate.py and pinn.py; for an NVIDIA GPU install torch from https://download.pytorch.org/whl/cu130
+torch>=2.6
+scikit-learn>=1.5
